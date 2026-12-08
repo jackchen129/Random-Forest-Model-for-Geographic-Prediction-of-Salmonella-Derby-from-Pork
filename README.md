@@ -39,4 +39,6 @@ R packages: `tidyverse`, `caret`, `ranger`, `readxl`, `janitor`, `pROC`, `ggplot
 
 **Citation:**  
 This workflow was developed for multiclass geographic classification of pork-associated *S.* Derby isolates based on pan-genomic features.  
-If used in a publication, please cite the corresponding methods description.
+If used in a publication, please cite: 
+
+>[Chen, Z., & Cui, M. (2026). Comparative genomics and machine learning reveal antimicrobial resistance landscapes, population structures, and geographic signatures of pork-associated *Salmonella* Derby across major producing countries. World Journal of Microbiology and Biotechnology, 42(11), 648.](https://link.springer.com/article/10.1007/s11274-026-05385-z).
